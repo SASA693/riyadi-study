@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#10243a" />
+  <meta name="description" content="منصة ليلة الامتحان لمراجعة مادتي كرة السلة وكرة اليد: ملخصات، بنك أسئلة، وامتحانات تفاعلية." />
+  <title>ليلة الامتحان | التربية الرياضية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية"><span class="brand-mark">ر</span><span><b>مِرساة</b><small>مذاكرة التربية الرياضية</small></span></a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <button class="nav-link active" data-view="home">الرئيسية</button>
+      <button class="nav-link" data-view="summaries">الملخصات</button>
+      <button class="nav-link" data-view="bank">بنك الأسئلة</button>
+      <button class="nav-link" data-view="exam">امتحان تجريبي</button>
+      <button class="nav-link" data-view="sources">المصادر</button>
+    </nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="فتح القائمة">☰</button>
+  </header>
+
+  <main class="container">
+    <section class="view active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> مراجعة ذكية · الفرقة الثانية</div>
+          <h1>ذاكر بذكاء،<br><em>وادخل الامتحان واثق.</em></h1>
+          <p>ملخصات مركزة وأسئلة تفاعلية في كرة السلة وكرة اليد. افهم الفكرة، اختبر نفسك، وتابع تقدمك خطوة بخطوة.</p>
+          <div class="hero-actions"><button class="btn btn-primary" data-go="summaries">ابدأ المذاكرة <span>←</span></button><button class="btn btn-ghost" data-go="exam">جرّب امتحانًا سريعًا</button></div>
+          <div class="hero-note"><span>✦</span> تقدمك محفوظ على هذا الجهاز تلقائيًا.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+          <div class="ball basketball"><span></span><i></i></div>
+          <div class="art-card card-top"><b>45</b><small>سؤالًا موضوعيًا</small></div>
+          <div class="art-card card-bottom"><b>30</b><small>سؤالًا مقاليًا</small></div>
+          <div class="art-label">LEARN · PRACTICE · SUCCEED</div>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card"><span class="stat-icon">◈</span><div><b id="statQuestions">50</b><small>سؤال موضوعي</small></div></div>
+        <div class="stat-card"><span class="stat-icon">▤</span><div><b>30</b><small>سؤال مقالي</small></div></div>
+        <div class="stat-card"><span class="stat-icon">◷</span><div><b id="statSolved">0</b><small>إجابة تمت مراجعتها</small></div></div>
+        <div class="stat-card"><span class="stat-icon">◎</span><div><b id="statPercent">0%</b><small>متوسط الدقة</small></div></div>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">اختار مسارك</span><h2>ابدأ بالمادة اللي محتاجها</h2></div><button class="text-button" data-go="bank">كل الأسئلة ←</button></div>
+      <div class="subject-grid">
+        <article class="subject-card basketball-card"><div class="subject-symbol">🏀</div><div class="subject-meta">المادة الأولى <span>17 اختيار + 8 صح وخطأ</span></div><h3>كرة السلة</h3><p>النشأة والتاريخ، المهارات الأساسية، الهجوم والدفاع.</p><div class="progress-line"><span id="basketProgress" style="width:0%"></span></div><div class="subject-foot"><small id="basketDone">لم تبدأ بعد</small><button data-subject="basketball" data-go="summaries">افتح المادة ←</button></div></article>
+        <article class="subject-card handball-card"><div class="subject-symbol">🤾</div><div class="subject-meta">المادة الثانية <span>20 اختيار + 5 صح وخطأ</span></div><h3>كرة اليد</h3><p>التاريخ والتطور، المهارات الهجومية، وأهم قواعد اللعبة.</p><div class="progress-line"><span id="handProgress" style="width:0%"></span></div><div class="subject-foot"><small id="handDone">لم تبدأ بعد</small><button data-subject="handball" data-go="summaries">افتح المادة ←</button></div></article>
+      </div>
+      <div class="tip-strip"><span class="tip-icon">✦</span><div><b>نصيحة المراجعة</b><p>ابدأ بقراءة الملخص، ثم حل الأسئلة من غير ما تبص على الإجابات. راجع أخطاءك وكرر المحاولة.</p></div></div>
+    </section>
+
+    <section class="view" id="summaries">
+      <div class="page-heading"><div><span class="eyebrow">افهم قبل ما تحفظ</span><h1>الملخصات</h1><p>أهم النقاط مرتبة في وحدات قصيرة وسهلة للمراجعة.</p></div><div class="segmented" id="summarySwitch"><button class="selected" data-subject="basketball">كرة السلة</button><button data-subject="handball">كرة اليد</button></div></div>
+      <div id="summaryContent" class="summary-layout"></div>
+    </section>
+
+    <section class="view" id="bank">
+      <div class="page-heading"><div><span class="eyebrow">اختبر معلوماتك</span><h1>بنك الأسئلة</h1><p>اختار المادة ونوع السؤال، وجاوب وشوف التصحيح فورًا.</p></div></div>
+      <div class="quiz-toolbar"><div class="segmented" id="bankSubject"><button class="selected" data-subject="basketball">كرة السلة</button><button data-subject="handball">كرة اليد</button></div><div class="segmented" id="bankType"><button class="selected" data-type="all">الكل</button><button data-type="mcq">اختيار</button><button data-type="tf">صح وخطأ</button><button data-type="essay">مقالي</button></div></div>
+      <div id="bankContent"></div>
+    </section>
+
+    <section class="view" id="exam">
+      <div class="page-heading"><div><span class="eyebrow">قيّم مستواك</span><h1>الامتحان التجريبي</h1><p>امتحان قصير من أسئلة بنك المراجعة، والنتيجة تظهر بعد التسليم.</p></div></div>
+      <div id="examSetup" class="exam-setup">
+        <div class="exam-intro"><div class="exam-icon">✎</div><h2>جاهز تختبر نفسك؟</h2><p>اختار المادة وعدد الأسئلة. هنخلط أسئلة الاختيار من متعدد والصح والخطأ.</p></div>
+        <div class="setup-controls"><label>المادة<select id="examSubject"><option value="all">المادتين معًا</option><option value="basketball">كرة السلة</option><option value="handball">كرة اليد</option></select></label><label>عدد الأسئلة<select id="examCount"><option value="10">10 أسئلة</option><option value="15">15 سؤالًا</option><option value="25">25 سؤالًا</option></select></label><button class="btn btn-primary" id="startExam">ابدأ الامتحان ←</button></div>
+      </div>
+      <div id="examRun" class="hidden"></div>
+    </section>
+
+    <section class="view" id="sources">
+      <div class="page-heading"><div><span class="eyebrow">المراجع الأصلية</span><h1>المصادر والملفات</h1><p>كل المحتوى الدراسي في الموقع مبني على الملفات المرفوعة للمراجعة.</p></div></div>
+      <div class="source-list">
+        <div class="source-item"><span class="file-icon">PDF</span><span><b>كرة السلة</b><small>الملف الدراسي الكامل المرفق في المحادثة · 52 صفحة</small></span></div>
+        <div class="source-item"><span class="file-icon">PDF</span><span><b>كرة اليد – الفرقة الثانية</b><small>تطبيقات الهجوم في كرة اليد · 99 صفحة</small></span></div>
+        <div class="source-item"><span class="file-icon">PDF</span><span><b>ملخص وبنك أسئلة كرة السلة وكرة اليد</b><small>الملخصات والأسئلة الموضوعية والمقالية · 5 صفحات</small></span></div>
+        <div class="source-item"><span class="file-icon">PDF</span><span><b>إجابات أسئلة التربية الرياضية</b><small>كرة اليد وكرة السلة والسباحة والغطس · 3 صفحات</small></span></div>
+      </div>
+      <div class="notice"><b>ملاحظة مهمة</b><p>تم إعداد الملخصات وبنك الأسئلة بالاستناد إلى الملفات المرفقة. ملفات الكتب الأصلية غير مضمّنة داخل نسخة الموقع العامة؛ أضفها فقط إذا كنت تملك حق إعادة نشرها أو لديك إذن بذلك.</p></div>
+    </section>
+    <footer class="footer"><span>مِرساة · مذاكرة التربية الرياضية</span><span>صُنع للمراجعة بتركيز ✦</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
